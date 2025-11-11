@@ -1,0 +1,4 @@
+<div id="nomePrincipal">
+    <h1 class="textoInicio">Oi! Eu sou a <br> Isabela Brasil.</h1>
+    <img src="avatarInicio.png" alt="" class="avatarInicio"> 
+    </div>
